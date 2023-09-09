@@ -2,11 +2,12 @@ Contributions are welcome! We thank everyone for their contributions to this rep
 
 ## Credits
 
-* [@blefnk](/blefnk), [Bleverse](/bleverse-web-labs)
-* [Vercel](/vercel), [Next.js](/vercel/next.js), [React](/facebook/react), [Node.js](/nodejs/node), [TypeScript](/microsoft/TypeScript), [JavaScript](/js-org/js.org)
+* [Bleverse](/bleverse-web-labs), [Nazarii Korniienko @blefnk](/blefnk)
+* [Vercel](/vercel), [Next.js](/vercel/next.js), [React](/facebook/react), [Node.js](/nodejs/node), [JS](/js-org/js.org), [TS](/microsoft/TypeScript)
 * [Vercel Store](/vercel/commerce), [SkateShop](/sadmann7/skateshop), [OneStopShop](/jackblatch/OneStopShop)
-* [shadcn/ui](/shadcn-ui/ui), [Taxonomy](/shadcn-ui/taxonomy), [Acme Corp](/juliusmarminge/acme-corp)
 * [create-t3-app](/t3-oss/create-t3-app), [useful-tools](/fellipeutaka/useful-tools), [mxkaske](/mxkaske/mxkaske.dev)
+* [shadcn/ui](/shadcn-ui/ui), [Taxonomy](/shadcn-ui/taxonomy), [Acme Corp](/juliusmarminge/acme-corp)
+* [next-auth-account-linking](https://github.com/rexfordessilfie/next-auth-account-linking/tree/app-router)
 
 ## Contributors
 
