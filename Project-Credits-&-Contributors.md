@@ -1,6 +1,6 @@
 Contributions are welcome! We thank everyone for their contributions to this repository. Your contributions will be acknowledged on this page. Please open an issue if you have any questions or suggestions. See the [contributing guide](https://github.com/blefnk/relivator/blob/main/CONTRIBUTING.md) for more information.
 
-## Credits
+## Project Credits
 
 * [Bleverse](/bleverse-web-labs), [Nazarii Korniienko @blefnk](/blefnk)
 * [Vercel](/vercel), [Next.js](/vercel/next.js), [React](/facebook/react), [Node.js](/nodejs/node), [JS](/js-org/js.org), [TS](/microsoft/TypeScript)
