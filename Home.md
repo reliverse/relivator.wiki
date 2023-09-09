@@ -1,3 +1,3 @@
-– Please read the [ReadMe of this project](https://github.com/blefnk/relivator#readme) first.
-
-– Check project [credits and collaborators](https://github.com/blefnk/relivator/wiki/Credits-&-Collaborators) also.
+### Table of contents:
+1. [Readme of this project](https://github.com/blefnk/relivator#readme)
+2. [Credits & collaborators](https://github.com/blefnk/relivator/wiki/Credits-&-Collaborators)
