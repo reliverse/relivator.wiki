@@ -8,6 +8,7 @@ Contributions are welcome! We thank everyone for their contributions to this rep
 * [create-t3-app](/t3-oss/create-t3-app), [useful-tools](/fellipeutaka/useful-tools), [mxkaske](/mxkaske/mxkaske.dev)
 * [shadcn/ui](/shadcn-ui/ui), [Taxonomy](/shadcn-ui/taxonomy), [Acme Corp](/juliusmarminge/acme-corp)
 * [next-auth-account-linking](https://github.com/rexfordessilfie/next-auth-account-linking/tree/app-router)
+* [Auth.js](https://github.com/nextauthjs/next-auth), [Clerk](https://github.com/clerkinc/javascript)
 
 ## Contributors
 
